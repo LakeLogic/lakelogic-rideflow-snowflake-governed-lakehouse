@@ -6,9 +6,9 @@ A runnable reference project for reporting, analytics and AI, powered by LakeLog
 
 Every new source adds engineering work. When teams build ingestion, transformation and quality checks differently, maintenance grows, governance drifts, and reports and AI applications inherit the gaps.
 
-**LakeLogic Core standardises ingestion, transformation, validation and materialisation through executable data contracts.** Schemas, ownership, quality rules and service levels live beside the processing, with agreed metrics and business concepts that people and AI agents read the same way.
+**LakeLogic Core standardises ingestion, transformation, validation and materialisation through executable data contracts.** Schemas, ownership, quality rules and service levels sit alongside processing definitions. Agreed metrics and business concepts give people and AI agents shared definitions to work from.
 
-RideFlow is a fictional ride-hailing business: seven domains, Bronze, Silver and Gold layers, CSV and JSON exports alongside PDFs, images and Word documents, run as Snowflake Notebooks on a compute pool and scheduled as Tasks, with **internal stages and a Git repository object**. The contracts are the same ones that run in the [Databricks reference project](https://github.com/LakeLogic/lakelogic-rideflow-databricks-governed-lakehouse); only the platform layer differs.
+RideFlow is a fictional ride-hailing business spanning seven domains and Bronze, Silver and Gold layers. It processes CSV, JSON, PDFs, images and Word documents through Snowflake Notebooks on a compute pool, using internal stages for landing, Snowflake Tasks for orchestration and a Git repository object for deployment. The contracts are the same ones that run in the [Databricks reference project](https://github.com/LakeLogic/lakelogic-rideflow-databricks-governed-lakehouse); only the platform layer differs.
 
 > RideFlow is a fictional business using synthetic data. This is a community reference from the LakeLogic team, not an official Snowflake product.
 
