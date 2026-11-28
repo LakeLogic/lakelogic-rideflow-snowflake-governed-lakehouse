@@ -113,3 +113,8 @@ contracts:
   - gold_dim_driver_profiles
   - gold_dim_use
   - silver_onboarding_insurance_certificates
+
+source_system:
+  name: Driver onboarding documents
+  kind: file_drop
+  formats: [pdf, image]

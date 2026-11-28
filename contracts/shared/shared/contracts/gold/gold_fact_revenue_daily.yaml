@@ -180,3 +180,10 @@ downstream:
         name: "rpt_rideflow_revenue_by_city"
         platform: powerbi
         managed: false
+
+upstream:
+- gold_fact_fx_rates_daily
+- gold_dim_date
+- gold_dim_city_master
+- gold_dim_vehicle_type
+

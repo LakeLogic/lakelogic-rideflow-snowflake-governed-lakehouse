@@ -119,3 +119,9 @@ contracts:
   enabled: true
   depends_on:
   - silver_hubspot_push_notifications
+
+source_system:
+  name: HubSpot
+  kind: saas_api
+  vendor: HubSpot
+  formats: [csv]

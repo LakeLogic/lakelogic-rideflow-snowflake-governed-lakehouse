@@ -104,3 +104,8 @@ contracts:
   enabled: true
   depends_on:
   - silver_driver_expenses_receipts
+
+source_system:
+  name: Driver expense receipts
+  kind: file_drop
+  formats: [image]

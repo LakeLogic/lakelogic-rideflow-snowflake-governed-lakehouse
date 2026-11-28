@@ -244,3 +244,8 @@ contracts:
   enabled: true
   depends_on:
   - silver_rideflow_rider_app_events
+
+source_system:
+  name: RideFlow app
+  kind: app_database
+  formats: [csv, json]

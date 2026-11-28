@@ -139,3 +139,10 @@ source:
 
 metadata:
   run_log_table: '{domain_catalog}.lakelogic_run_log'
+
+metrics:
+- name: Insurance certificates
+  of: Insurance certificate
+  expression: COUNT(*)
+  additivity: additive
+  description: Insurance certificates drivers supplied at onboarding.

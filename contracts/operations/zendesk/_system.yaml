@@ -119,3 +119,9 @@ contracts:
   enabled: true
   depends_on:
   - silver_zendesk_support_tickets
+
+source_system:
+  name: Zendesk
+  kind: saas_api
+  vendor: Zendesk
+  formats: [csv]

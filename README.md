@@ -1,12 +1,14 @@
 # RideFlow: Data Platform Architecture on Snowflake
 
-**Build a decentralised Snowflake lakehouse with shared governance.**
+**Build a decentralised Snowflake lakehouse with shared governance**
 
-Businesses need data they can trust, but ingestion, transformation and quality checks are often implemented differently across teams. Ownership is unclear, governance is inconsistent, and every new source adds more custom code to maintain. **LakeLogic Core standardises ingestion, transformation, validation and materialisation through executable data contracts**, giving domain teams a consistent way to deliver governed data products.
+A runnable reference project for reporting, analytics and AI, powered by LakeLogic and executable data contracts.
 
-RideFlow demonstrates this on Snowflake: CSV and JSON exports alongside PDFs, images and Word documents, processed by Snowflake Notebooks and scheduled as Snowflake Tasks.
+Every new source adds engineering work. When teams build ingestion, transformation and quality checks differently, maintenance grows, governance drifts, and reports and AI applications inherit the gaps.
 
-This synthetic reference project uses **Snowflake Notebooks on a compute pool, Tasks, internal stages and a Git repository object**, with **158 contracts across seven domains** and Bronze, Silver and Gold layers. The contracts are the same ones that run in the [Databricks reference project](https://github.com/LakeLogic/lakelogic-rideflow-databricks-governed-lakehouse); only the platform layer differs.
+**LakeLogic Core standardises ingestion, transformation, validation and materialisation through executable data contracts.** Schemas, ownership, quality rules and service levels live beside the processing, with agreed metrics and business concepts that people and AI agents read the same way.
+
+RideFlow is a fictional ride-hailing business: seven domains, Bronze, Silver and Gold layers, CSV and JSON exports alongside PDFs, images and Word documents, run as Snowflake Notebooks on a compute pool and scheduled as Tasks, with **internal stages and a Git repository object**. The contracts are the same ones that run in the [Databricks reference project](https://github.com/LakeLogic/lakelogic-rideflow-databricks-governed-lakehouse); only the platform layer differs.
 
 > RideFlow is a fictional business using synthetic data. This is a community reference from the LakeLogic team, not an official Snowflake product.
 
@@ -29,7 +31,7 @@ Domains: Marketplace, Payments, Operations, Marketing, Business, Reference and S
 
 | Path | Contents |
 | --- | --- |
-| `contracts/` | Domain and system registries plus 158 contracts, identical to Databricks |
+| `contracts/` | Domain and system registries plus the same 158 contracts as Databricks |
 | `platform/snowflake/notebooks/` | Setup, pipeline driver, test data, SLO checks, maintenance, erasure and retention |
 | `platform/snowflake/tasks/` | One task graph per system, the mesh orchestrator and admin, monitor, privacy and test tasks |
 | `platform/snowflake/sql/` | One-time bootstrap (database, warehouse, Git repository) and setup |

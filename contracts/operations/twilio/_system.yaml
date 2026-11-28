@@ -110,3 +110,9 @@ contracts:
   enabled: true
   depends_on:
   - silver_twilio_sms_logs
+
+source_system:
+  name: Twilio
+  kind: saas_api
+  vendor: Twilio
+  formats: [csv]

@@ -141,3 +141,9 @@ contracts:
   enabled: true
   depends_on:
   - silver_google_analytics_app_events
+
+source_system:
+  name: Google Analytics 4
+  kind: saas_api
+  vendor: Google
+  formats: [csv]

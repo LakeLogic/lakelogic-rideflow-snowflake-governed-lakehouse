@@ -101,3 +101,9 @@ contracts:
   enabled: true
   depends_on:
   - silver_google_ads_campaigns
+
+source_system:
+  name: Google Ads
+  kind: saas_api
+  vendor: Google
+  formats: [csv]
