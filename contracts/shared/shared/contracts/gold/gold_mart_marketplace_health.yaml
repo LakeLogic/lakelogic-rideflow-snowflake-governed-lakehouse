@@ -170,3 +170,8 @@ downstream:
         name: "rpt_rideflow_executive"
         platform: powerbi
         managed: false
+
+upstream:
+- gold_dim_date
+- gold_dim_city_master
+

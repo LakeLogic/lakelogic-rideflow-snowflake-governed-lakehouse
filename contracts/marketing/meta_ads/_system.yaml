@@ -96,3 +96,9 @@ contracts:
   enabled: true
   depends_on:
   - silver_meta_ads_campaigns
+
+source_system:
+  name: Meta Ads
+  kind: saas_api
+  vendor: Meta
+  formats: [csv]

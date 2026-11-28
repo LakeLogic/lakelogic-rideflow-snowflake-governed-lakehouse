@@ -216,3 +216,8 @@ contracts:
   depends_on:
   - gold_dim_currency
   - silver_internal_fx_rates_daily
+
+source_system:
+  name: Internal reference data
+  kind: file_drop
+  formats: [csv]

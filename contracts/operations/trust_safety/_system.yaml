@@ -103,3 +103,8 @@ contracts:
   enabled: true
   depends_on:
   - silver_trust_safety_incident_reports
+
+source_system:
+  name: Trust and safety incident reports
+  kind: file_drop
+  formats: [docx]

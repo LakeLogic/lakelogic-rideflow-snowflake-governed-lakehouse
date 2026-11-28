@@ -183,3 +183,10 @@ source:
 
 metadata:
   run_log_table: '{domain_catalog}.lakelogic_run_log'
+
+metrics:
+- name: Background checks
+  of: Background check
+  expression: COUNT(*)
+  additivity: additive
+  description: Driver background checks run through Checkr.

@@ -138,3 +138,15 @@ source:
 
 metadata:
   run_log_table: '{domain_catalog}.lakelogic_run_log'
+
+metrics:
+- name: Refunds
+  of: Refund
+  expression: COUNT(*)
+  additivity: additive
+  description: Refunds issued to riders against a charge.
+- name: Refunded amount total
+  of: Refund
+  expression: SUM(refunded_amount)
+  additivity: additive
+  description: The amount refunded to riders. Summed as stored, not converted between currencies.

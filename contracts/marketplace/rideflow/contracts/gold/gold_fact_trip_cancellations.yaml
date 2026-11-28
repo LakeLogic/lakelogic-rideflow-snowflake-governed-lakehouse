@@ -181,3 +181,11 @@ source:
 
 metadata:
   run_log_table: '{domain_catalog}.lakelogic_run_log'
+
+metrics:
+- name: Cancelled trips
+  also_called: [cancellations]
+  of: Trip
+  expression: COUNT(*)
+  additivity: additive
+  description: Trips cancelled by the rider or the driver before pickup.

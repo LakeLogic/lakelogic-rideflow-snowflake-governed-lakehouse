@@ -263,3 +263,11 @@ source:
 
 metadata:
   run_log_table: '{domain_catalog}.lakelogic_run_log'
+
+metrics:
+- name: Support tickets
+  also_called: [tickets]
+  of: Support ticket
+  expression: COUNT(*)
+  additivity: additive
+  description: Tickets riders and drivers raised with support.

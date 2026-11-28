@@ -192,3 +192,9 @@ contracts:
   enabled: true
   depends_on:
   - silver_salesforce_cases
+
+source_system:
+  name: Salesforce CRM
+  kind: saas_api
+  vendor: Salesforce
+  formats: [json]

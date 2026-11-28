@@ -168,3 +168,16 @@ source:
 
 metadata:
   run_log_table: '{domain_catalog}.lakelogic_run_log'
+
+metrics:
+- name: SMS messages
+  also_called: [texts]
+  of: Sms log
+  expression: SUM(message_count)
+  additivity: additive
+  description: Text messages sent and received through Twilio.
+- name: SMS cost
+  of: Sms log
+  expression: SUM(message_price)
+  additivity: additive
+  description: What the text messages cost. Summed as stored, not converted between currencies.

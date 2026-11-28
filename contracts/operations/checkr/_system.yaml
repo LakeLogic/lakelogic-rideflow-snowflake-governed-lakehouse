@@ -127,3 +127,9 @@ contracts:
   - gold_dim_driver_profiles
   - gold_dim_result
   - silver_checkr_background_checks
+
+source_system:
+  name: Checkr background checks
+  kind: saas_api
+  vendor: Checkr
+  formats: [csv, pdf]

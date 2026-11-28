@@ -109,7 +109,6 @@ links:
   type: table
   path: table:{silver_root}.{silver_layer}_rideflow_trip_completed
 
-upstream: []
 
 materialization:
   fact:
@@ -123,3 +122,17 @@ source:
 
 metadata:
   run_log_table: '{domain_catalog}.lakelogic_run_log'
+
+upstream:
+- gold_dim_date
+
+
+downstream:
+- name: City partner trip extract
+  type: feed
+  destination: city_transport_authority
+  format: json
+  delivery: api
+  refresh: daily 06:00 UTC
+  owner: Data Engineering
+  columns_used: [activity_date, total_distance_km, total_duration_minutes]

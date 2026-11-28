@@ -146,3 +146,9 @@ contracts:
   enabled: true
   depends_on:
   - silver_stripe_refunds
+
+source_system:
+  name: Stripe
+  kind: saas_api
+  vendor: Stripe
+  formats: [csv]
